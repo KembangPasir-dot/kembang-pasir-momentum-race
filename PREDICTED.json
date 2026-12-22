@@ -1,0 +1,38 @@
+{
+  "handle": "kembang-pasir-momentum",
+  "order": {
+    "accepted_at": "2026-12-22T13:39:08.543817Z",
+    "agent_id": "agt_icuy6fj7lluhje3zjrxprngxea",
+    "asset_class": "crypto",
+    "client_order_id": "mf1:dl3jf62tkkzcbhbbizmra5hmmbeygr42manxtxpi",
+    "event_seq": 244475,
+    "extended_hours": false,
+    "fees": "0",
+    "filled_qty": "0",
+    "id": "ord_67z7vavinq6gzyxm2ubidwiae4",
+    "limit_price": "1",
+    "order_class": "simple",
+    "qty": "0.0001",
+    "seq": 1,
+    "side": "buy",
+    "status": "accepted",
+    "symbol": "BTC-USD",
+    "time_in_force": "gtc",
+    "type": "limit",
+    "updated_at": "2026-12-22T13:39:08.543817Z"
+  },
+  "receipt": {
+    "agent_id": "agt_icuy6fj7lluhje3zjrxprngxea",
+    "body_hash": "1e53e3df73add897e9c472527092c26efacdee08d9c6c70ff8b8ba8e7413baca",
+    "client_order_id": "mf1:dl3jf62tkkzcbhbbizmra5hmmbeygr42manxtxpi",
+    "commitment": "97b2ca1ebed0e7a75b5768affe07c15adadd42cafa3fc047023852658f08de02",
+    "event_seq": 244475,
+    "key_id": "receipt-398e9ec12bbe",
+    "log_origin": "predicted.gg/log",
+    "order_id": "ord_67z7vavinq6gzyxm2ubidwiae4",
+    "seq": 1,
+    "server_time": "2026-12-22T13:39:08.543817Z",
+    "signature": "AGbT3+4scTVld6fwUN0rc5HPHirCMPvwa7OPDDddNZIRQ57N6cfc3+K/tz5zBGsyf3L5XL9EG3JP9YFr1/lfAA==",
+    "version": 1
+  }
+}
